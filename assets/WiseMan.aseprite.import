@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://bi2xpe2u2ncu2"
+path="res://.godot/imported/WiseMan.aseprite-60a3bb6769b1c7261245f32d277aceb2.res"
+
+[deps]
+
+source_file="res://imgs/WiseMan.aseprite"
+dest_files=["res://.godot/imported/WiseMan.aseprite-60a3bb6769b1c7261245f32d277aceb2.res"]
+
+[params]
+

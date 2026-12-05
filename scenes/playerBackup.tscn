@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://xu861xe8yfp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wlow4"]
+
+[node name="Player" type="CharacterBody2D" unique_id=482961245]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1028794323]
+shape = SubResource("RectangleShape2D_wlow4")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=759881416]
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=952229839]
+zoom = Vector2(3, 3)
+limit_enabled = false
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=312034549]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1484807047]
