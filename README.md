@@ -11,7 +11,7 @@
 
 ## About the Project
 
-Dracclivity is my independently developed 2D precision platformer inspired by games such as Celeste or Noita
+Dracclivity is my passion project, a 2D precision platformer inspired by games such as Celeste or Noita
 
 The project follows a young dragon on a journey through a dangerous mountain world, gradually developing new abilities and growing stronger while exploring increasingly challenging environments.
 
